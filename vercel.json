@@ -1,5 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "outputDirectory": "dist-static"
+  "outputDirectory": "dist-static",
+  "redirects": [
+    { "source": "/slides", "destination": "/slide/", "permanent": true },
+    { "source": "/slides/:path*", "destination": "/slide/:path*", "permanent": true }
+  ]
 }
