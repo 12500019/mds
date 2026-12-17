@@ -1,0 +1,18 @@
+import{j as o}from"./jsx-runtime-BjG_zV1W.js";import{r as u}from"./index-BSnFy17d.js";const k="mds-accordion__root",A="mds-accordion__item",E="mds-accordion__trigger",I="mds-accordion__open",N="mds-accordion__body",v="mds-accordion__content",D="mds-accordion__noMotion",t={root:k,item:A,trigger:E,open:I,body:N,content:v,noMotion:D};function q({item:n,open:s,onToggle:d}){const a=u.useRef(null);return u.useEffect(()=>{const r=a.current;r&&(s?r.style.maxHeight=r.scrollHeight+"px":r.style.maxHeight="0px")},[s]),o.jsxs("div",{className:t.item,children:[o.jsx("button",{className:`${t.trigger} ${s?t.open:""}`,onClick:d,"aria-expanded":s,children:n.title}),o.jsx("div",{ref:a,className:`${t.body} ${s?t.open:""}`,style:{maxHeight:0},children:o.jsx("div",{className:t.content,children:n.children})})]})}function b({items:n,defaultOpen:s=[],multiple:d=!1,motion:a=!0}){const[r,j]=u.useState(s),w=e=>{j(m=>m.includes(e)?m.filter(T=>T!==e):d?[...m,e]:[e])};return o.jsx("div",{className:[t.root,a?"":t.noMotion].filter(Boolean).join(" "),children:n.map(e=>o.jsx(q,{item:e,open:r.includes(e.key),onToggle:()=>w(e.key)},e.key))})}b.__docgenInfo={description:"",methods:[],displayName:"Accordion",props:{items:{required:!0,tsType:{name:"Array",elements:[{name:"AccordionItem"}],raw:"AccordionItem[]"},description:""},defaultOpen:{required:!1,tsType:{name:"Array",elements:[{name:"string"}],raw:"string[]"},description:"",defaultValue:{value:"[]",computed:!1}},multiple:{required:!1,tsType:{name:"boolean"},description:"",defaultValue:{value:"false",computed:!1}},motion:{required:!1,tsType:{name:"boolean"},description:'펼침·체크·누름 애니메이션. `false`면 바로 바뀌어요. 앱 전체는 상위 요소에 `data-mds-motion="off"`로 끌 수 있어요.',defaultValue:{value:"true",computed:!1}}}};const p=[{key:"what",title:"디자인 시스템이란 무엇인가요?",children:"디자인 시스템은 제품을 구성하는 컴포넌트, 패턴, 가이드라인의 집합입니다. 일관된 사용자 경험을 제공하고 개발 속도를 높이는 데 도움이 됩니다."},{key:"why",title:"왜 Storybook을 사용하나요?",children:"Storybook은 UI 컴포넌트를 독립적으로 개발하고 문서화할 수 있는 도구입니다. 각 컴포넌트의 다양한 상태를 시각적으로 확인하고, 자동으로 문서를 생성할 수 있습니다."},{key:"how",title:"CSS Modules를 사용하는 이유는 무엇인가요?",children:"CSS Modules는 클래스 이름을 컴포넌트 단위로 스코핑하여 전역 스타일 충돌을 방지합니다. 별도의 런타임 없이 동작하여 번들 크기가 작고 성능이 우수합니다."},{key:"extend",title:"새로운 컴포넌트를 어떻게 추가하나요?",children:"src/components/ComponentName/ 폴더를 만들고 .tsx와 .module.css 파일을 추가합니다. 그 다음 src/stories/에 .stories.tsx 파일을 작성하면 Storybook이 자동으로 감지합니다."}],$={title:"컴포넌트/Accordion",component:b,parameters:{layout:"padded",docs:{description:{component:"클릭하면 내용이 펼쳐지는 아코디언 컴포넌트예요. multiple 옵션으로 여러 항목을 동시에 열 수 있어요."}}},tags:["autodocs"],argTypes:{multiple:{control:"boolean"}},decorators:[n=>o.jsx("div",{style:{maxWidth:600},children:o.jsx(n,{})})]},c={args:{items:p}},i={name:"Default Open",args:{items:p,defaultOpen:["what"]}},l={name:"Multiple Open",args:{items:p,multiple:!0,defaultOpen:["what","why"]}};var f,y,g;c.parameters={...c.parameters,docs:{...(f=c.parameters)==null?void 0:f.docs,source:{originalSource:`{
+  args: {
+    items: ITEMS
+  }
+}`,...(g=(y=c.parameters)==null?void 0:y.docs)==null?void 0:g.source}}};var h,x,_;i.parameters={...i.parameters,docs:{...(h=i.parameters)==null?void 0:h.docs,source:{originalSource:`{
+  name: 'Default Open',
+  args: {
+    items: ITEMS,
+    defaultOpen: ['what']
+  }
+}`,...(_=(x=i.parameters)==null?void 0:x.docs)==null?void 0:_.source}}};var S,M,O;l.parameters={...l.parameters,docs:{...(S=l.parameters)==null?void 0:S.docs,source:{originalSource:`{
+  name: 'Multiple Open',
+  args: {
+    items: ITEMS,
+    multiple: true,
+    defaultOpen: ['what', 'why']
+  }
+}`,...(O=(M=l.parameters)==null?void 0:M.docs)==null?void 0:O.source}}};const R=["Default","DefaultOpen","Multiple"];export{c as Default,i as DefaultOpen,l as Multiple,R as __namedExportsOrder,$ as default};

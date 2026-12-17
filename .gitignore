@@ -1,0 +1,8 @@
+# 루트의 모든 파일/폴더 무시
+/*
+
+# 정적 사이트 결과물(데모·문서·Storybook)만 추적 — Vercel 배포용
+!/dist-static
+
+# .gitignore 자체는 추적
+!/.gitignore
